@@ -32,7 +32,7 @@ public class AuthController {
      */
     @PostMapping("/register")
     public ResponseEntity<?> registerUser(@Valid @RequestBody RegisterRequest request) {
-        log.info("Registering user with email: {}", request.getEmail());
+        log.info("Registering user with email : {}", request.getEmail());
         return ResponseEntity.ok(authService.registerUser(request));
     }
 
